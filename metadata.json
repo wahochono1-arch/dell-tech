@@ -1,0 +1,6 @@
+{
+  "name": "DellTech",
+  "description": "Mobile app for delltech.live with seamless browsing, offline recovery, file uploads, and native Android controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

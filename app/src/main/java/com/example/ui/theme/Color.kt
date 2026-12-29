@@ -1,0 +1,53 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Core brand palette aligned with the DellTech icon (#0E1728) and electric cyan accents
+val BrandBlue = Color(0xFF1D4ED8)
+val BrandBlueLight = Color(0xFF60A5FA)
+val BrandCyan = Color(0xFF06B6D4)
+val BrandCyanBright = Color(0xFF22D3EE)
+val NavySplash = Color(0xFF0E1728)
+val NavyDeep = Color(0xFF09101D)
+
+// Light palette
+val LightPrimary = Color(0xFF1D4ED8)
+val LightOnPrimary = Color(0xFFFFFFFF)
+val LightPrimaryContainer = Color(0xFFDBEAFE)
+val LightOnPrimaryContainer = Color(0xFF0B2559)
+val LightSecondary = Color(0xFF0891B2)
+val LightOnSecondary = Color(0xFFFFFFFF)
+val LightSecondaryContainer = Color(0xFFCFFAFE)
+val LightOnSecondaryContainer = Color(0xFF083344)
+val LightBackground = Color(0xFFF8FAFC)
+val LightOnBackground = Color(0xFF0F172A)
+val LightSurface = Color(0xFFFFFFFF)
+val LightOnSurface = Color(0xFF0F172A)
+val LightSurfaceVariant = Color(0xFFEFF4F9)
+val LightOnSurfaceVariant = Color(0xFF475569)
+val LightOutline = Color(0xFFCBD5E1)
+val LightError = Color(0xFFDC2626)
+val LightOnError = Color(0xFFFFFFFF)
+val LightErrorContainer = Color(0xFFFEE2E2)
+val LightOnErrorContainer = Color(0xFF7F1D1D)
+
+// Dark palette
+val DarkPrimary = Color(0xFF60A5FA)
+val DarkOnPrimary = Color(0xFF06204A)
+val DarkPrimaryContainer = Color(0xFF1E3A8A)
+val DarkOnPrimaryContainer = Color(0xFFDBEAFE)
+val DarkSecondary = Color(0xFF22D3EE)
+val DarkOnSecondary = Color(0xFF042F3B)
+val DarkSecondaryContainer = Color(0xFF164E63)
+val DarkOnSecondaryContainer = Color(0xFFCFFAFE)
+val DarkBackground = Color(0xFF09101D)
+val DarkOnBackground = Color(0xFFE2E8F0)
+val DarkSurface = Color(0xFF0E1728)
+val DarkOnSurface = Color(0xFFF1F5F9)
+val DarkSurfaceVariant = Color(0xFF172236)
+val DarkOnSurfaceVariant = Color(0xFF94A3B8)
+val DarkOutline = Color(0xFF28354C)
+val DarkError = Color(0xFFF87171)
+val DarkOnError = Color(0xFF450A0A)
+val DarkErrorContainer = Color(0xFF7F1D1D)
+val DarkOnErrorContainer = Color(0xFFFEE2E2)

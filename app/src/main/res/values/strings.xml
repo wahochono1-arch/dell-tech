@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">DellTech</string>
+    <string name="website_url">https://delltech.live</string>
+    <string name="website_display_host">delltech.live</string>
+
+    <!-- Splash & Loading -->
+    <string name="splash_tagline">Connecting to delltech.live</string>
+    <string name="cd_app_logo">DellTech app logo</string>
+    <string name="cd_offline_illustration">Connection unavailable illustration</string>
+
+    <!-- Navigation & Actions -->
+    <string name="nav_back">Back</string>
+    <string name="nav_forward">Forward</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_reload">Reload</string>
+    <string name="nav_menu">Menu</string>
+    <string name="action_show_controls">Show controls</string>
+    <string name="action_hide_controls">Full screen</string>
+    <string name="action_try_again">Try again</string>
+    <string name="action_open_in_browser">Open in browser</string>
+    <string name="action_share_page">Share link</string>
+    <string name="action_copy_link">Copy link</string>
+    <string name="action_clear_cache">Clear cache</string>
+    <string name="action_desktop_site">Desktop view</string>
+    <string name="action_exit_fullscreen_video">Exit fullscreen video</string>
+    <string name="action_close">Close</string>
+
+    <!-- Theme Selector -->
+    <string name="menu_title">App Menu</string>
+    <string name="menu_current_page">Current page</string>
+    <string name="menu_section_navigation">Tools</string>
+    <string name="menu_section_preferences">Appearance &amp; Display</string>
+    <string name="menu_theme_label">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="menu_desktop_subtitle">Request desktop version of the website</string>
+    <string name="menu_fullscreen_subtitle">Hide bottom bar for maximum screen space</string>
+    <string name="menu_clear_cache_subtitle">Refresh stored assets without signing out</string>
+    <string name="menu_app_version">Version %1$s</string>
+
+    <!-- Error & Offline States -->
+    <string name="offline_title">No internet connection</string>
+    <string name="offline_message">Check your Wi-Fi or mobile data and try again to load delltech.live.</string>
+    <string name="error_title">Unable to load page</string>
+    <string name="error_message">We could not reach delltech.live right now. You can retry or open the site in your browser.</string>
+    <string name="error_ssl_title">Connection not private</string>
+    <string name="error_ssl_message">A secure HTTPS connection could not be verified for this page, so loading was blocked for your safety.</string>
+    <string name="error_code_label">Error: %1$s</string>
+
+    <!-- Feedback Messages -->
+    <string name="msg_press_back_again">Press back again to exit DellTech</string>
+    <string name="msg_link_copied">Link copied to clipboard</string>
+    <string name="msg_cache_cleared">Cache cleared</string>
+    <string name="msg_download_started">Download started</string>
+    <string name="msg_download_failed">Could not start download</string>
+    <string name="msg_no_app_found">No app available to open this link</string>
+    <string name="msg_desktop_on">Desktop view enabled</string>
+    <string name="msg_desktop_off">Mobile view enabled</string>
+    <string name="msg_fullscreen_hint">Tap the corner button anytime to show controls</string>
+    <string name="msg_back_online">Back online — tap Try again or wait to reload</string>
+    <string name="msg_ssl_blocked">Blocked unsafe SSL connection</string>
+    <string name="share_chooser_title">Share link</string>
+</resources>
